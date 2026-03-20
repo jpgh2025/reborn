@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKSPHERE | Premium Basketball Shoes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">&#9734;</span>
+                KICKSPHERE
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#trending">Trending</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#tech">Technology</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon">&#9790;</span>
+                </button>
+                <button class="nav-cta">Shop Now</button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">2026 Collection</div>
+                <h1 class="hero-title">
+                    <span class="line">Step Into</span>
+                    <span class="line gradient-text">The Future</span>
+                    <span class="line">Of Hoops</span>
+                </h1>
+                <p class="hero-description">
+                    Discover the most innovative basketball shoes engineered for
+                    explosive performance, unmatched comfort, and court-dominating style.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#collection" class="btn btn-primary">
+                        Explore Collection
+                        <span class="btn-arrow">&rarr;</span>
+                    </a>
+                    <a href="#tech" class="btn btn-outline">
+                        <span class="play-icon">&#9654;</span>
+                        Watch Tech Film
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="150">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Pro Athletes</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="48">0</span><span class="stat-suffix">K</span>
+                        <span class="stat-label">5-Star Reviews</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="12">0</span>
+                        <span class="stat-label">Tech Patents</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="shoe-showcase">
+                    <div class="shoe-ring"></div>
+                    <div class="shoe-ring ring-2"></div>
+                    <div class="shoe-card-hero">
+                        <div class="shoe-emoji">&#128095;</div>
+                        <div class="floating-tag tag-1">Air Max+</div>
+                        <div class="floating-tag tag-2">Carbon Fiber</div>
+                        <div class="floating-tag tag-3">React Foam</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>JORDAN 39 ELITE</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>NIKE GT HUSTLE 3</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>ADIDAS AE 2</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>PUMA MB.04</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>NEW BALANCE TWO WXY V5</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>UNDER ARMOUR CURRY 12</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>NIKE BOOK 2</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>JORDAN 39 ELITE</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>NIKE GT HUSTLE 3</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>ADIDAS AE 2</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>PUMA MB.04</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>NEW BALANCE TWO WXY V5</span>
+                <span class="marquee-dot">&#9670;</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trending Section -->
+    <section class="trending-section" id="trending">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hot Right Now</span>
+                <h2 class="section-title">Trending <span class="gradient-text">This Week</span></h2>
+                <p class="section-subtitle">The shoes everyone's talking about on and off the court</p>
+            </div>
+            <div class="trending-grid">
+                <div class="trending-card featured" data-tilt>
+                    <div class="card-badge">&#128293; #1 Trending</div>
+                    <div class="card-image">
+                        <div class="shoe-visual visual-1">&#128095;</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Nike</div>
+                        <h3 class="card-title">Air Jordan 39 Elite</h3>
+                        <p class="card-desc">Revolutionary Formula 23 foam meets carbon fiber for the ultimate game shoe.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$210</span>
+                            <div class="card-rating">
+                                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                <span class="rating-count">(2.4K)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="trending-card" data-tilt>
+                    <div class="card-badge badge-new">New Release</div>
+                    <div class="card-image">
+                        <div class="shoe-visual visual-2">&#128095;</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Nike</div>
+                        <h3 class="card-title">GT Hustle 3</h3>
+                        <p class="card-desc">Built for versatile guards who shift between speeds effortlessly.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$190</span>
+                            <div class="card-rating">
+                                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                                <span class="rating-count">(1.8K)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="trending-card" data-tilt>
+                    <div class="card-badge badge-hot">Selling Fast</div>
+                    <div class="card-image">
+                        <div class="shoe-visual visual-3">&#128095;</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Adidas</div>
+                        <h3 class="card-title">Anthony Edwards AE 2</h3>
+                        <p class="card-desc">Ant's signature line delivers explosive power with Lightstrike Pro cushioning.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$150</span>
+                            <div class="card-rating">
+                                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                <span class="rating-count">(3.1K)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="trending-card" data-tilt>
+                    <div class="card-badge badge-collab">Collab</div>
+                    <div class="card-image">
+                        <div class="shoe-visual visual-4">&#128095;</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Puma</div>
+                        <h3 class="card-title">MB.04 LaMelo Ball</h3>
+                        <p class="card-desc">Melo's wildest design yet with NITRO foam and an eye-catching aesthetic.</p>
+                        <div class="card-footer">
+                            <span class="card-price">$135</span>
+                            <div class="card-rating">
+                                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                                <span class="rating-count">(1.2K)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection-section" id="collection">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Full Lineup</span>
+                <h2 class="section-title">The <span class="gradient-text">2026 Collection</span></h2>
+                <p class="section-subtitle">Performance meets style in every silhouette</p>
+            </div>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nike">Nike</button>
+                <button class="filter-btn" data-filter="jordan">Jordan</button>
+                <button class="filter-btn" data-filter="adidas">Adidas</button>
+                <button class="filter-btn" data-filter="puma">Puma</button>
+                <button class="filter-btn" data-filter="nb">New Balance</button>
+                <button class="filter-btn" data-filter="ua">Under Armour</button>
+            </div>
+            <div class="collection-grid" id="collectionGrid">
+                <!-- Cards injected by JS -->
+            </div>
+            <div class="load-more-container">
+                <button class="btn btn-outline" id="loadMore">Load More Shoes</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="tech-section" id="tech">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Innovation</span>
+                <h2 class="section-title">Cutting-Edge <span class="gradient-text">Shoe Tech</span></h2>
+                <p class="section-subtitle">What makes modern basketball shoes a game-changer</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card" data-aos="fade-up">
+                    <div class="tech-icon">&#9889;</div>
+                    <h3>React + Zoom Air</h3>
+                    <p>Dual-density foam stacks combined with pressurized Zoom Air units deliver explosive energy return on every step and jump.</p>
+                    <div class="tech-bar">
+                        <div class="tech-bar-fill" data-width="95"></div>
+                    </div>
+                    <span class="tech-stat">Energy Return: 95%</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-delay="100">
+                    <div class="tech-icon">&#127759;</div>
+                    <h3>Carbon Fiber Plates</h3>
+                    <p>Full-length carbon fiber plates provide rigid propulsion and stability for explosive cuts and powerful takeoffs.</p>
+                    <div class="tech-bar">
+                        <div class="tech-bar-fill" data-width="88"></div>
+                    </div>
+                    <span class="tech-stat">Stability: 88%</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-delay="200">
+                    <div class="tech-icon">&#129529;</div>
+                    <h3>Adaptive Fit Systems</h3>
+                    <p>Woven Flyknit and Primeknit uppers with internal caging adapt to your foot shape for a locked-in, custom feel.</p>
+                    <div class="tech-bar">
+                        <div class="tech-bar-fill" data-width="92"></div>
+                    </div>
+                    <span class="tech-stat">Comfort: 92%</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-delay="300">
+                    <div class="tech-icon">&#128737;</div>
+                    <h3>Multi-Directional Traction</h3>
+                    <p>Herringbone and blade-pattern outsoles with sticky rubber compounds grip any court surface for sharp cuts and stops.</p>
+                    <div class="tech-bar">
+                        <div class="tech-bar-fill" data-width="90"></div>
+                    </div>
+                    <span class="tech-stat">Grip: 90%</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-delay="400">
+                    <div class="tech-icon">&#127776;</div>
+                    <h3>Lightweight Construction</h3>
+                    <p>Engineered meshes and minimal overlays reduce weight without sacrificing support, keeping you fast and agile.</p>
+                    <div class="tech-bar">
+                        <div class="tech-bar-fill" data-width="85"></div>
+                    </div>
+                    <span class="tech-stat">Weight Savings: 85%</span>
+                </div>
+                <div class="tech-card" data-aos="fade-up" data-delay="500">
+                    <div class="tech-icon">&#9851;</div>
+                    <h3>Sustainable Materials</h3>
+                    <p>Recycled polyester, bio-based foams, and plant-derived rubber reduce environmental impact without compromising play.</p>
+                    <div class="tech-bar">
+                        <div class="tech-bar-fill" data-width="78"></div>
+                    </div>
+                    <span class="tech-stat">Eco Score: 78%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Community</span>
+                <h2 class="section-title">What Players <span class="gradient-text">Are Saying</span></h2>
+                <p class="section-subtitle">Real reviews from hoopers who put these shoes to the test</p>
+            </div>
+            <div class="reviews-carousel" id="reviewsCarousel">
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"The Jordan 39 is the best shoe I've ever played in. The carbon plate gives you a spring in your step that's unmatched. Worth every penny."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">MJ</div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Marcus Johnson</span>
+                            <span class="reviewer-role">College Point Guard</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"AE 2s are insane. The traction is crazy good on dusty courts, and Lightstrike Pro is the softest, bounciest foam I've tried."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">SK</div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Sarah Kim</span>
+                            <span class="reviewer-role">Streetball Player</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                    <p class="review-text">"The Curry 12s feel like they were molded for my feet. UA Flow outsole is crazy smooth for transitions. Only wish they came in more colorways."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">DW</div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Devon Williams</span>
+                            <span class="reviewer-role">High School Forward</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"Nike Book 2 is the sleeper hit. Clean design, incredible court feel, and Devin Booker's attention to detail shows in every stitch."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">TR</div>
+                        <div class="reviewer-info">
+                            <span class="reviewer-name">Tyler Robinson</span>
+                            <span class="reviewer-role">Rec League MVP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-card">
+                <div class="newsletter-content">
+                    <h2>Stay in the <span class="gradient-text">Game</span></h2>
+                    <p>Get early access to drops, exclusive reviews, and insider tech breakdowns.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                    <span class="newsletter-note">Join 25,000+ sneakerheads. No spam, ever.</span>
+                </div>
+                <div class="newsletter-visual">
+                    <div class="newsletter-shoe">&#128095;</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">&#9734;</span>
+                        KICKSPHERE
+                    </a>
+                    <p>Your premium destination for basketball shoe culture, reviews, and tech breakdowns.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">&#120143;</a>
+                        <a href="#" aria-label="Instagram">&#9675;</a>
+                        <a href="#" aria-label="YouTube">&#9654;</a>
+                        <a href="#" aria-label="TikTok">&#9834;</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#trending">Trending</a>
+                    <a href="#collection">Collection</a>
+                    <a href="#tech">Technology</a>
+                    <a href="#reviews">Reviews</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Brands</h4>
+                    <a href="#">Nike</a>
+                    <a href="#">Jordan</a>
+                    <a href="#">Adidas</a>
+                    <a href="#">Puma</a>
+                    <a href="#">New Balance</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Privacy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KICKSPHERE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
