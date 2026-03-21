@@ -3,151 +3,156 @@
 // ============================================
 
 // --- Shoe Image Database ---
-// Using high-quality images from Unsplash (free, no hotlink restrictions)
+// Using high-quality sneaker images from Unsplash (free, no hotlink restrictions)
 const shoeImages = {
-    jordan39: "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&q=80",
-    gtcut3: "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&q=80",
+    ja3: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
+    lebron23: "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&q=80",
+    kd18: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&q=80",
     book2: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80",
-    lebron22: "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&q=80",
-    kd17: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&q=80",
+    gtcut3: "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&q=80",
+    sabrina3: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80",
+    shai001: "https://images.unsplash.com/photo-1579338559194-a162d19bf842?w=600&q=80",
     ae2: "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=600&q=80",
-    harden8: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80",
-    mb04: "https://images.unsplash.com/photo-1579338559194-a162d19bf842?w=600&q=80",
-    allpro: "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=600&q=80",
-    twowxy: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
-    kawhi3: "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600&q=80",
+    harden10: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80",
+    don7: "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=600&q=80",
     curry12: "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=600&q=80",
-    curryflow: "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80",
-    ja2: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80",
-    luka3: "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=600&q=80",
-    tatum3: "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600&q=80",
+    scoot2: "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80",
+    allpro2: "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600&q=80",
+    twowxy: "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=600&q=80",
+    kai2: "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600&q=80",
+    jordan39: "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&q=80",
+    luka3: "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&q=80",
+    tatum3: "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=600&q=80",
+    mb04: "https://images.unsplash.com/photo-1612902456551-404b5c8b73f2?w=600&q=80",
     generic1: "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&q=80",
-    generic2: "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=600&q=80",
     hero: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
 };
 
-// --- Trending Shoes Data ---
+// --- Trending Shoes Data (March 2026) ---
 const trendingShoes = [
     {
         brand: "Nike",
-        name: "Air Jordan 39 Elite",
-        desc: "Revolutionary Formula 23 foam meets carbon fiber for the ultimate game shoe.",
-        price: "$210",
-        rating: 5.0,
-        reviews: "2.4K",
+        name: "Ja 3",
+        desc: "StockX's bestselling performance shoe. Full-length Hybrid ZoomX foam — the bounciest Ja ever. Micro-traction outsole inspired by Morant's crossovers.",
+        price: "$135",
+        rating: 4.9,
+        reviews: "3.8K",
         badge: "&#128293; #1 Trending",
         badgeClass: "",
-        image: shoeImages.jordan39,
+        image: shoeImages.ja3,
         featured: true
     },
     {
         brand: "Nike",
-        name: "GT Hustle 3",
-        desc: "Built for versatile guards who shift between speeds effortlessly.",
-        price: "$190",
-        rating: 4.5,
-        reviews: "1.8K",
-        badge: "New Release",
+        name: "LeBron 23",
+        desc: "LeBron's farewell signature. Crown Containment System, full-length ZoomX, carbon fiber shank. 23 colorways, each telling a career story.",
+        price: "$200",
+        rating: 4.9,
+        reviews: "2.8K",
+        badge: "Farewell Edition",
+        badgeClass: "badge-hot",
+        image: shoeImages.lebron23,
+        featured: false
+    },
+    {
+        brand: "Converse",
+        name: "SHAI 001",
+        desc: "NBA MVP Shai Gilgeous-Alexander's first signature. Zipper closure, CX foam, radial traction. The shoe of 2025-2026.",
+        price: "$130",
+        rating: 4.8,
+        reviews: "3.2K",
+        badge: "MVP's Pick",
         badgeClass: "badge-new",
-        image: shoeImages.gtcut3,
+        image: shoeImages.shai001,
         featured: false
     },
     {
         brand: "Adidas",
         name: "Anthony Edwards AE 2",
-        desc: "Ant's signature line delivers explosive power with Lightstrike Pro cushioning.",
-        price: "$150",
+        desc: "Ant-Man's explosive second sig with Lightstrike + Boost combo and Propulsion Plate. Worn at the 2026 All-Star Game.",
+        price: "$100",
         rating: 4.9,
-        reviews: "3.1K",
-        badge: "Selling Fast",
-        badgeClass: "badge-hot",
-        image: shoeImages.ae2,
-        featured: false
-    },
-    {
-        brand: "Puma",
-        name: "MB.04 LaMelo Ball",
-        desc: "Melo's wildest design yet with NITRO foam and an eye-catching aesthetic.",
-        price: "$135",
-        rating: 4.6,
-        reviews: "1.2K",
-        badge: "Collab",
+        reviews: "3.5K",
+        badge: "Best Value",
         badgeClass: "badge-collab",
-        image: shoeImages.mb04,
+        image: shoeImages.ae2,
         featured: false
     }
 ];
 
-// --- News Data ---
+// --- News Data (Real March 2026 releases) ---
 const newsArticles = [
     {
-        category: "New Release",
-        title: "Nike Unveils Air Jordan 40 - The Next Evolution of Flight",
-        summary: "Nike officially announces the Air Jordan 40 with revolutionary AJ40 Air unit, full-length carbon fiber plate, and sustainable Flyknit upper. Expected to drop Fall 2026.",
-        date: "Mar 18, 2026",
-        image: shoeImages.jordan39,
+        category: "Farewell",
+        title: "Nike LeBron 23 Drops 'Masked Menace' Colorway — March 24",
+        summary: "LeBron James' final signature shoe continues with the 'Masked Menace' colorway at $210. The Crown Containment System, ZoomX midsole, and special packaging make this a generational farewell sneaker. 23 career-inspired colorways planned.",
+        date: "Mar 20, 2026",
+        image: shoeImages.lebron23,
         hot: true
     },
     {
-        category: "Signature Shoe",
-        title: "Anthony Edwards AE 3 Teased in Timberwolves Colorway",
-        summary: "Adidas gives fans a first look at the AE 3 with upgraded Lightstrike Pro 2.0 cushioning and a bold new silhouette inspired by Ant's explosive playstyle.",
-        date: "Mar 15, 2026",
-        image: shoeImages.ae2,
+        category: "New Drop",
+        title: "Nike Ja 3 'Tri-State' & 'At Dawn' Release Today — $135 Each",
+        summary: "Ja Morant's third signature shoe officially drops in two colorways. The full-length Hybrid ZoomX foam makes it Nike's bounciest guard shoe ever. Already StockX's bestselling performance basketball shoe.",
+        date: "Mar 19, 2026",
+        image: shoeImages.ja3,
         hot: true
     },
     {
         category: "Collab",
-        title: "LaMelo Ball x Puma MB.05 'Galaxy' Edition Drops Next Month",
-        summary: "LaMelo's fifth signature shoe features an all-new NITRO Elite foam stack, holographic upper details, and a glow-in-the-dark outsole. Limited release April 2026.",
-        date: "Mar 12, 2026",
-        image: shoeImages.mb04,
-        hot: false
-    },
-    {
-        category: "Technology",
-        title: "Under Armour Curry 13 to Feature AI-Powered Fit System",
-        summary: "Stephen Curry's next signature will feature UA's new SmartFit technology that automatically adjusts lacing tension based on movement patterns during play.",
+        title: "Fragment x Nike Book 2 Sold Out Instantly at $150",
+        summary: "Hiroshi Fujiwara's Fragment Design collaboration with Devin Booker's Book 2 dropped March 10 and sold out within minutes. Resale prices already 3x retail on secondary markets.",
         date: "Mar 10, 2026",
-        image: shoeImages.curry12,
-        hot: false
-    },
-    {
-        category: "Trending",
-        title: "Nike Book 3 Surfaces in Leaked Images - Booker Approved",
-        summary: "Leaked factory images reveal Devin Booker's third Nike signature shoe with a sleek low-cut design, Air Zoom Strobel, and premium leather overlays.",
-        date: "Mar 8, 2026",
         image: shoeImages.book2,
         hot: false
     },
     {
-        category: "Culture",
-        title: "Best Basketball Shoes for Outdoor Courts in 2026",
-        summary: "Our expert panel tested 20+ shoes on asphalt and concrete. The Nike GT Cut 3, Curry 12, and AE 2 emerged as the top performers for outdoor hoopers.",
-        date: "Mar 5, 2026",
-        image: shoeImages.generic1,
+        category: "All-Star",
+        title: "Adidas Harden Vol. 10 x Willy Chavarria Drops at All-Star Weekend",
+        summary: "James Harden's 10th signature shoe debuted in a Willy Chavarria collaboration during NBA All-Star Weekend. The 'Year of the Horse' colorway features eggplant purple with horsehair accents.",
+        date: "Mar 8, 2026",
+        image: shoeImages.harden10,
+        hot: false
+    },
+    {
+        category: "Upcoming",
+        title: "Nike Ja 3 'Jurassic Park' Pack Coming April 10 — Two Colorways",
+        summary: "Nike teases a Jurassic Park-themed Ja 3 pack for April. Two colorways inspired by the film franchise, each at $135. Expect heavy demand given the Ja 3's current hype.",
+        date: "Mar 15, 2026",
+        image: shoeImages.sabrina3,
+        hot: false
+    },
+    {
+        category: "Rising Star",
+        title: "Cooper Flagg's New Balance Signature Shoe Expected Before Year End",
+        summary: "Top 2025 draft pick Cooper Flagg is currently in New Balance player-exclusive TWO WXY v5s with the Dallas Mavericks. A full signature shoe is expected before 2026 ends — NB's biggest basketball bet yet.",
+        date: "Mar 12, 2026",
+        image: shoeImages.twowxy,
         hot: false
     }
 ];
 
-// --- Shoe Collection Data ---
+// --- Shoe Collection Data (Updated March 2026) ---
 const shoes = [
-    { brand: "Nike", filter: "nike", name: "Air Zoom G.T. Cut 3", price: "$180", rating: 4.8, reviews: "2.1K", desc: "Ultra-responsive cushioning for quick guards.", image: shoeImages.gtcut3 },
-    { brand: "Jordan", filter: "jordan", name: "Air Jordan 39", price: "$210", rating: 5.0, reviews: "2.4K", desc: "Formula 23 foam meets carbon fiber plate.", image: shoeImages.jordan39 },
-    { brand: "Jordan", filter: "jordan", name: "Luka 3", price: "$140", rating: 4.6, reviews: "1.5K", desc: "Designed for Luka's step-back game.", image: shoeImages.luka3 },
-    { brand: "Nike", filter: "nike", name: "Book 2", price: "$150", rating: 4.7, reviews: "1.9K", desc: "Devin Booker's refined court classic.", image: shoeImages.book2 },
-    { brand: "Nike", filter: "nike", name: "LeBron XXII", price: "$200", rating: 4.5, reviews: "1.7K", desc: "Max cushioning for powerful players.", image: shoeImages.lebron22 },
-    { brand: "Adidas", filter: "adidas", name: "Anthony Edwards AE 2", price: "$150", rating: 4.9, reviews: "3.1K", desc: "Explosive Lightstrike Pro cushioning.", image: shoeImages.ae2 },
-    { brand: "Adidas", filter: "adidas", name: "Harden Vol. 8", price: "$160", rating: 4.4, reviews: "1.3K", desc: "Built for the craftiest stepbacks.", image: shoeImages.harden8 },
-    { brand: "Puma", filter: "puma", name: "MB.04", price: "$135", rating: 4.6, reviews: "1.2K", desc: "LaMelo's wildest NITRO foam design.", image: shoeImages.mb04 },
-    { brand: "Puma", filter: "puma", name: "All-Pro NITRO", price: "$130", rating: 4.3, reviews: "890", desc: "Versatile performance at a great price.", image: shoeImages.allpro },
-    { brand: "New Balance", filter: "nb", name: "TWO WXY v5", price: "$165", rating: 4.7, reviews: "1.1K", desc: "FuelCell foam for unreal court feel.", image: shoeImages.twowxy },
-    { brand: "New Balance", filter: "nb", name: "Kawhi 3", price: "$150", rating: 4.5, reviews: "980", desc: "Board man's lockdown stability shoe.", image: shoeImages.kawhi3 },
-    { brand: "Under Armour", filter: "ua", name: "Curry 12", price: "$160", rating: 4.8, reviews: "2.0K", desc: "UA Flow for smooth transitions.", image: shoeImages.curry12 },
-    { brand: "Under Armour", filter: "ua", name: "Curry Flow 11", price: "$170", rating: 4.6, reviews: "1.6K", desc: "Grippy and light for quick guards.", image: shoeImages.curryflow },
-    { brand: "Nike", filter: "nike", name: "KD 17", price: "$160", rating: 4.5, reviews: "1.4K", desc: "Full-length Zoom Strobel for KD's game.", image: shoeImages.kd17 },
-    { brand: "Jordan", filter: "jordan", name: "Tatum 3", price: "$130", rating: 4.4, reviews: "1.1K", desc: "Jayson Tatum's lightweight signature.", image: shoeImages.tatum3 },
-    { brand: "Nike", filter: "nike", name: "Ja 2", price: "$130", rating: 4.7, reviews: "2.2K", desc: "Built for explosive athleticism.", image: shoeImages.ja2 },
+    { brand: "Nike", filter: "nike", name: "Ja 3", price: "$135", rating: 4.9, reviews: "3.8K", desc: "Hybrid ZoomX foam — bounciest Ja shoe ever.", image: shoeImages.ja3 },
+    { brand: "Nike", filter: "nike", name: "LeBron 23", price: "$200", rating: 4.9, reviews: "2.8K", desc: "LeBron's farewell shoe. Crown Containment System.", image: shoeImages.lebron23 },
+    { brand: "Nike", filter: "nike", name: "KD 18", price: "$155", rating: 4.8, reviews: "2.1K", desc: "Highest friction coefficient (0.89) on hardwood.", image: shoeImages.kd18 },
+    { brand: "Nike", filter: "nike", name: "Book 2", price: "$145", rating: 4.7, reviews: "1.9K", desc: "Booker's refined low-cut with Cushlon 3.0 + Zoom Air.", image: shoeImages.book2 },
+    { brand: "Nike", filter: "nike", name: "G.T. Cut 3", price: "$190", rating: 4.8, reviews: "2.3K", desc: "First Nike shoe with full-length ZoomX. Explosive.", image: shoeImages.gtcut3 },
+    { brand: "Nike", filter: "nike", name: "Sabrina 3", price: "$135", rating: 4.7, reviews: "1.6K", desc: "Pleated cable lockdown. NBA + WNBA favorite.", image: shoeImages.sabrina3 },
+    { brand: "Converse", filter: "nike", name: "SHAI 001", price: "$130", rating: 4.8, reviews: "3.2K", desc: "MVP's first sig. Zipper closure, CX foam.", image: shoeImages.shai001 },
+    { brand: "Adidas", filter: "adidas", name: "Anthony Edwards AE 2", price: "$100", rating: 4.9, reviews: "3.5K", desc: "Lightstrike + Boost combo. All-Star worn.", image: shoeImages.ae2 },
+    { brand: "Adidas", filter: "adidas", name: "Harden Vol. 10", price: "$160", rating: 4.5, reviews: "1.4K", desc: "Harden's 10th sig with full Boost cushioning.", image: shoeImages.harden10 },
+    { brand: "Adidas", filter: "adidas", name: "D.O.N. Issue #7", price: "$120", rating: 4.6, reviews: "1.2K", desc: "Donovan Mitchell's best. Radial traction + Lightstrike Pro.", image: shoeImages.don7 },
+    { brand: "Puma", filter: "puma", name: "Scoot Zeros II", price: "$130", rating: 4.6, reviews: "1.3K", desc: "Scoot Henderson's NITROFOAM nitrogen-infused sig.", image: shoeImages.scoot2 },
+    { brand: "Puma", filter: "puma", name: "All-Pro NITRO 2", price: "$130", rating: 4.4, reviews: "920", desc: "NITRO SQD foam for quick cuts and lateral moves.", image: shoeImages.allpro2 },
+    { brand: "Puma", filter: "puma", name: "MB.04", price: "$135", rating: 4.5, reviews: "1.1K", desc: "LaMelo's wildest NITRO foam design yet.", image: shoeImages.mb04 },
+    { brand: "New Balance", filter: "nb", name: "TWO WXY v5", price: "$120", rating: 4.7, reviews: "1.3K", desc: "FuelCell + Fresh Foam X. Best bang-for-buck.", image: shoeImages.twowxy },
+    { brand: "Under Armour", filter: "ua", name: "Curry 12", price: "$140", rating: 4.8, reviews: "2.2K", desc: "Dual-density UA Flow. Light, bouncy, grippy.", image: shoeImages.curry12 },
+    { brand: "Jordan", filter: "jordan", name: "Air Jordan 39", price: "$210", rating: 4.8, reviews: "2.4K", desc: "Formula 23 foam + carbon fiber plate.", image: shoeImages.jordan39 },
+    { brand: "Jordan", filter: "jordan", name: "Luka 3", price: "$140", rating: 4.6, reviews: "1.5K", desc: "Designed for Luka's signature step-back game.", image: shoeImages.luka3 },
+    { brand: "Jordan", filter: "jordan", name: "Tatum 3", price: "$130", rating: 4.5, reviews: "1.2K", desc: "Jayson Tatum's lightweight signature shoe.", image: shoeImages.tatum3 },
+    { brand: "ANTA", filter: "other", name: "KAI 2 (Kyrie)", price: "$125", rating: 4.7, reviews: "1.8K", desc: "Kyrie's bouncy, reactive sig with premium traction.", image: shoeImages.kai2 },
 ];
 
 let displayCount = 8;
@@ -268,7 +273,7 @@ function initTrending() {
     const grid = document.getElementById("trendingGrid");
     if (!grid) return;
 
-    grid.innerHTML = trendingShoes.map((shoe, i) => `
+    grid.innerHTML = trendingShoes.map((shoe) => `
         <div class="trending-card ${shoe.featured ? 'featured' : ''}" data-tilt>
             <div class="card-badge ${shoe.badgeClass}">${shoe.badge}</div>
             <div class="card-image">
