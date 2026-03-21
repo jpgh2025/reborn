@@ -23,6 +23,7 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#trending">Trending</a></li>
+                <li><a href="#news">News</a></li>
                 <li><a href="#collection">Collection</a></li>
                 <li><a href="#tech">Technology</a></li>
                 <li><a href="#reviews">Reviews</a></li>
@@ -86,7 +87,7 @@
                     <div class="shoe-ring"></div>
                     <div class="shoe-ring ring-2"></div>
                     <div class="shoe-card-hero">
-                        <div class="shoe-emoji">&#128095;</div>
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Basketball Shoe" class="hero-shoe-img" id="heroShoeImg">
                         <div class="floating-tag tag-1">Air Max+</div>
                         <div class="floating-tag tag-2">Carbon Fiber</div>
                         <div class="floating-tag tag-3">React Foam</div>
@@ -118,6 +119,8 @@
                 <span class="marquee-dot">&#9670;</span>
                 <span>NIKE BOOK 2</span>
                 <span class="marquee-dot">&#9670;</span>
+                <span>NIKE JA 2</span>
+                <span class="marquee-dot">&#9670;</span>
                 <span>JORDAN 39 ELITE</span>
                 <span class="marquee-dot">&#9670;</span>
                 <span>NIKE GT HUSTLE 3</span>
@@ -140,79 +143,22 @@
                 <h2 class="section-title">Trending <span class="gradient-text">This Week</span></h2>
                 <p class="section-subtitle">The shoes everyone's talking about on and off the court</p>
             </div>
-            <div class="trending-grid">
-                <div class="trending-card featured" data-tilt>
-                    <div class="card-badge">&#128293; #1 Trending</div>
-                    <div class="card-image">
-                        <div class="shoe-visual visual-1">&#128095;</div>
-                    </div>
-                    <div class="card-content">
-                        <div class="card-brand">Nike</div>
-                        <h3 class="card-title">Air Jordan 39 Elite</h3>
-                        <p class="card-desc">Revolutionary Formula 23 foam meets carbon fiber for the ultimate game shoe.</p>
-                        <div class="card-footer">
-                            <span class="card-price">$210</span>
-                            <div class="card-rating">
-                                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                                <span class="rating-count">(2.4K)</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="trending-card" data-tilt>
-                    <div class="card-badge badge-new">New Release</div>
-                    <div class="card-image">
-                        <div class="shoe-visual visual-2">&#128095;</div>
-                    </div>
-                    <div class="card-content">
-                        <div class="card-brand">Nike</div>
-                        <h3 class="card-title">GT Hustle 3</h3>
-                        <p class="card-desc">Built for versatile guards who shift between speeds effortlessly.</p>
-                        <div class="card-footer">
-                            <span class="card-price">$190</span>
-                            <div class="card-rating">
-                                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
-                                <span class="rating-count">(1.8K)</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="trending-card" data-tilt>
-                    <div class="card-badge badge-hot">Selling Fast</div>
-                    <div class="card-image">
-                        <div class="shoe-visual visual-3">&#128095;</div>
-                    </div>
-                    <div class="card-content">
-                        <div class="card-brand">Adidas</div>
-                        <h3 class="card-title">Anthony Edwards AE 2</h3>
-                        <p class="card-desc">Ant's signature line delivers explosive power with Lightstrike Pro cushioning.</p>
-                        <div class="card-footer">
-                            <span class="card-price">$150</span>
-                            <div class="card-rating">
-                                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                                <span class="rating-count">(3.1K)</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="trending-card" data-tilt>
-                    <div class="card-badge badge-collab">Collab</div>
-                    <div class="card-image">
-                        <div class="shoe-visual visual-4">&#128095;</div>
-                    </div>
-                    <div class="card-content">
-                        <div class="card-brand">Puma</div>
-                        <h3 class="card-title">MB.04 LaMelo Ball</h3>
-                        <p class="card-desc">Melo's wildest design yet with NITRO foam and an eye-catching aesthetic.</p>
-                        <div class="card-footer">
-                            <span class="card-price">$135</span>
-                            <div class="card-rating">
-                                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
-                                <span class="rating-count">(1.2K)</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="trending-grid" id="trendingGrid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section" id="news">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Latest Drops</span>
+                <h2 class="section-title">Basketball Shoe <span class="gradient-text">News</span></h2>
+                <p class="section-subtitle">Stay updated with the hottest releases, collabs, and sneaker culture</p>
+            </div>
+            <div class="news-grid" id="newsGrid">
+                <!-- Injected by JS -->
             </div>
         </div>
     </section>
@@ -382,7 +328,7 @@
                     <span class="newsletter-note">Join 25,000+ sneakerheads. No spam, ever.</span>
                 </div>
                 <div class="newsletter-visual">
-                    <div class="newsletter-shoe">&#128095;</div>
+                    <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?w=400&q=80" alt="Basketball Shoes" class="newsletter-shoe-img">
                 </div>
             </div>
         </div>
@@ -408,6 +354,7 @@
                 <div class="footer-links">
                     <h4>Quick Links</h4>
                     <a href="#trending">Trending</a>
+                    <a href="#news">News</a>
                     <a href="#collection">Collection</a>
                     <a href="#tech">Technology</a>
                     <a href="#reviews">Reviews</a>

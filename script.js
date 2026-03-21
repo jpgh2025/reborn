@@ -2,24 +2,152 @@
 // KICKSPHERE - Interactive JavaScript
 // ============================================
 
+// --- Shoe Image Database ---
+// Using high-quality images from Unsplash (free, no hotlink restrictions)
+const shoeImages = {
+    jordan39: "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&q=80",
+    gtcut3: "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&q=80",
+    book2: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80",
+    lebron22: "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&q=80",
+    kd17: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&q=80",
+    ae2: "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=600&q=80",
+    harden8: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80",
+    mb04: "https://images.unsplash.com/photo-1579338559194-a162d19bf842?w=600&q=80",
+    allpro: "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=600&q=80",
+    twowxy: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
+    kawhi3: "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600&q=80",
+    curry12: "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=600&q=80",
+    curryflow: "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80",
+    ja2: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80",
+    luka3: "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=600&q=80",
+    tatum3: "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600&q=80",
+    generic1: "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&q=80",
+    generic2: "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=600&q=80",
+    hero: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+};
+
+// --- Trending Shoes Data ---
+const trendingShoes = [
+    {
+        brand: "Nike",
+        name: "Air Jordan 39 Elite",
+        desc: "Revolutionary Formula 23 foam meets carbon fiber for the ultimate game shoe.",
+        price: "$210",
+        rating: 5.0,
+        reviews: "2.4K",
+        badge: "&#128293; #1 Trending",
+        badgeClass: "",
+        image: shoeImages.jordan39,
+        featured: true
+    },
+    {
+        brand: "Nike",
+        name: "GT Hustle 3",
+        desc: "Built for versatile guards who shift between speeds effortlessly.",
+        price: "$190",
+        rating: 4.5,
+        reviews: "1.8K",
+        badge: "New Release",
+        badgeClass: "badge-new",
+        image: shoeImages.gtcut3,
+        featured: false
+    },
+    {
+        brand: "Adidas",
+        name: "Anthony Edwards AE 2",
+        desc: "Ant's signature line delivers explosive power with Lightstrike Pro cushioning.",
+        price: "$150",
+        rating: 4.9,
+        reviews: "3.1K",
+        badge: "Selling Fast",
+        badgeClass: "badge-hot",
+        image: shoeImages.ae2,
+        featured: false
+    },
+    {
+        brand: "Puma",
+        name: "MB.04 LaMelo Ball",
+        desc: "Melo's wildest design yet with NITRO foam and an eye-catching aesthetic.",
+        price: "$135",
+        rating: 4.6,
+        reviews: "1.2K",
+        badge: "Collab",
+        badgeClass: "badge-collab",
+        image: shoeImages.mb04,
+        featured: false
+    }
+];
+
+// --- News Data ---
+const newsArticles = [
+    {
+        category: "New Release",
+        title: "Nike Unveils Air Jordan 40 - The Next Evolution of Flight",
+        summary: "Nike officially announces the Air Jordan 40 with revolutionary AJ40 Air unit, full-length carbon fiber plate, and sustainable Flyknit upper. Expected to drop Fall 2026.",
+        date: "Mar 18, 2026",
+        image: shoeImages.jordan39,
+        hot: true
+    },
+    {
+        category: "Signature Shoe",
+        title: "Anthony Edwards AE 3 Teased in Timberwolves Colorway",
+        summary: "Adidas gives fans a first look at the AE 3 with upgraded Lightstrike Pro 2.0 cushioning and a bold new silhouette inspired by Ant's explosive playstyle.",
+        date: "Mar 15, 2026",
+        image: shoeImages.ae2,
+        hot: true
+    },
+    {
+        category: "Collab",
+        title: "LaMelo Ball x Puma MB.05 'Galaxy' Edition Drops Next Month",
+        summary: "LaMelo's fifth signature shoe features an all-new NITRO Elite foam stack, holographic upper details, and a glow-in-the-dark outsole. Limited release April 2026.",
+        date: "Mar 12, 2026",
+        image: shoeImages.mb04,
+        hot: false
+    },
+    {
+        category: "Technology",
+        title: "Under Armour Curry 13 to Feature AI-Powered Fit System",
+        summary: "Stephen Curry's next signature will feature UA's new SmartFit technology that automatically adjusts lacing tension based on movement patterns during play.",
+        date: "Mar 10, 2026",
+        image: shoeImages.curry12,
+        hot: false
+    },
+    {
+        category: "Trending",
+        title: "Nike Book 3 Surfaces in Leaked Images - Booker Approved",
+        summary: "Leaked factory images reveal Devin Booker's third Nike signature shoe with a sleek low-cut design, Air Zoom Strobel, and premium leather overlays.",
+        date: "Mar 8, 2026",
+        image: shoeImages.book2,
+        hot: false
+    },
+    {
+        category: "Culture",
+        title: "Best Basketball Shoes for Outdoor Courts in 2026",
+        summary: "Our expert panel tested 20+ shoes on asphalt and concrete. The Nike GT Cut 3, Curry 12, and AE 2 emerged as the top performers for outdoor hoopers.",
+        date: "Mar 5, 2026",
+        image: shoeImages.generic1,
+        hot: false
+    }
+];
+
 // --- Shoe Collection Data ---
 const shoes = [
-    { brand: "Nike", filter: "nike", name: "Air Zoom G.T. Cut 3", price: "$180", rating: 4.8, reviews: "2.1K", desc: "Ultra-responsive cushioning for quick guards.", hue: 0 },
-    { brand: "Jordan", filter: "jordan", name: "Air Jordan 39", price: "$210", rating: 5.0, reviews: "2.4K", desc: "Formula 23 foam meets carbon fiber plate.", hue: 20 },
-    { brand: "Jordan", filter: "jordan", name: "Luka 3", price: "$140", rating: 4.6, reviews: "1.5K", desc: "Designed for Luka's step-back game.", hue: 200 },
-    { brand: "Nike", filter: "nike", name: "Book 2", price: "$150", rating: 4.7, reviews: "1.9K", desc: "Devin Booker's refined court classic.", hue: 30 },
-    { brand: "Nike", filter: "nike", name: "LeBron XXII", price: "$200", rating: 4.5, reviews: "1.7K", desc: "Max cushioning for powerful players.", hue: 280 },
-    { brand: "Adidas", filter: "adidas", name: "Anthony Edwards AE 2", price: "$150", rating: 4.9, reviews: "3.1K", desc: "Explosive Lightstrike Pro cushioning.", hue: 120 },
-    { brand: "Adidas", filter: "adidas", name: "Harden Vol. 8", price: "$160", rating: 4.4, reviews: "1.3K", desc: "Built for the craftiest stepbacks.", hue: 60 },
-    { brand: "Puma", filter: "puma", name: "MB.04", price: "$135", rating: 4.6, reviews: "1.2K", desc: "LaMelo's wildest NITRO foam design.", hue: 240 },
-    { brand: "Puma", filter: "puma", name: "All-Pro NITRO", price: "$130", rating: 4.3, reviews: "890", desc: "Versatile performance at a great price.", hue: 180 },
-    { brand: "New Balance", filter: "nb", name: "TWO WXY v5", price: "$165", rating: 4.7, reviews: "1.1K", desc: "FuelCell foam for unreal court feel.", hue: 320 },
-    { brand: "New Balance", filter: "nb", name: "Kawhi 3", price: "$150", rating: 4.5, reviews: "980", desc: "Board man's lockdown stability shoe.", hue: 90 },
-    { brand: "Under Armour", filter: "ua", name: "Curry 12", price: "$160", rating: 4.8, reviews: "2.0K", desc: "UA Flow for smooth transitions.", hue: 45 },
-    { brand: "Under Armour", filter: "ua", name: "Curry Flow 11", price: "$170", rating: 4.6, reviews: "1.6K", desc: "Grippy and light for quick guards.", hue: 300 },
-    { brand: "Nike", filter: "nike", name: "KD 17", price: "$160", rating: 4.5, reviews: "1.4K", desc: "Full-length Zoom Strobel for KD's game.", hue: 150 },
-    { brand: "Jordan", filter: "jordan", name: "Tatum 3", price: "$130", rating: 4.4, reviews: "1.1K", desc: "Jayson Tatum's lightweight signature.", hue: 210 },
-    { brand: "Nike", filter: "nike", name: "Ja 2", price: "$130", rating: 4.7, reviews: "2.2K", desc: "Built for explosive athleticism.", hue: 340 },
+    { brand: "Nike", filter: "nike", name: "Air Zoom G.T. Cut 3", price: "$180", rating: 4.8, reviews: "2.1K", desc: "Ultra-responsive cushioning for quick guards.", image: shoeImages.gtcut3 },
+    { brand: "Jordan", filter: "jordan", name: "Air Jordan 39", price: "$210", rating: 5.0, reviews: "2.4K", desc: "Formula 23 foam meets carbon fiber plate.", image: shoeImages.jordan39 },
+    { brand: "Jordan", filter: "jordan", name: "Luka 3", price: "$140", rating: 4.6, reviews: "1.5K", desc: "Designed for Luka's step-back game.", image: shoeImages.luka3 },
+    { brand: "Nike", filter: "nike", name: "Book 2", price: "$150", rating: 4.7, reviews: "1.9K", desc: "Devin Booker's refined court classic.", image: shoeImages.book2 },
+    { brand: "Nike", filter: "nike", name: "LeBron XXII", price: "$200", rating: 4.5, reviews: "1.7K", desc: "Max cushioning for powerful players.", image: shoeImages.lebron22 },
+    { brand: "Adidas", filter: "adidas", name: "Anthony Edwards AE 2", price: "$150", rating: 4.9, reviews: "3.1K", desc: "Explosive Lightstrike Pro cushioning.", image: shoeImages.ae2 },
+    { brand: "Adidas", filter: "adidas", name: "Harden Vol. 8", price: "$160", rating: 4.4, reviews: "1.3K", desc: "Built for the craftiest stepbacks.", image: shoeImages.harden8 },
+    { brand: "Puma", filter: "puma", name: "MB.04", price: "$135", rating: 4.6, reviews: "1.2K", desc: "LaMelo's wildest NITRO foam design.", image: shoeImages.mb04 },
+    { brand: "Puma", filter: "puma", name: "All-Pro NITRO", price: "$130", rating: 4.3, reviews: "890", desc: "Versatile performance at a great price.", image: shoeImages.allpro },
+    { brand: "New Balance", filter: "nb", name: "TWO WXY v5", price: "$165", rating: 4.7, reviews: "1.1K", desc: "FuelCell foam for unreal court feel.", image: shoeImages.twowxy },
+    { brand: "New Balance", filter: "nb", name: "Kawhi 3", price: "$150", rating: 4.5, reviews: "980", desc: "Board man's lockdown stability shoe.", image: shoeImages.kawhi3 },
+    { brand: "Under Armour", filter: "ua", name: "Curry 12", price: "$160", rating: 4.8, reviews: "2.0K", desc: "UA Flow for smooth transitions.", image: shoeImages.curry12 },
+    { brand: "Under Armour", filter: "ua", name: "Curry Flow 11", price: "$170", rating: 4.6, reviews: "1.6K", desc: "Grippy and light for quick guards.", image: shoeImages.curryflow },
+    { brand: "Nike", filter: "nike", name: "KD 17", price: "$160", rating: 4.5, reviews: "1.4K", desc: "Full-length Zoom Strobel for KD's game.", image: shoeImages.kd17 },
+    { brand: "Jordan", filter: "jordan", name: "Tatum 3", price: "$130", rating: 4.4, reviews: "1.1K", desc: "Jayson Tatum's lightweight signature.", image: shoeImages.tatum3 },
+    { brand: "Nike", filter: "nike", name: "Ja 2", price: "$130", rating: 4.7, reviews: "2.2K", desc: "Built for explosive athleticism.", image: shoeImages.ja2 },
 ];
 
 let displayCount = 8;
@@ -30,6 +158,8 @@ document.addEventListener("DOMContentLoaded", () => {
     initNavbar();
     initThemeToggle();
     initHeroStats();
+    initTrending();
+    initNews();
     initCollection();
     initFilters();
     initLoadMore();
@@ -56,7 +186,6 @@ function initNavbar() {
         });
     });
 
-    // Highlight active section on scroll
     const sections = document.querySelectorAll("section[id]");
     window.addEventListener("scroll", () => {
         const scrollPos = window.scrollY + 150;
@@ -134,6 +263,54 @@ function animateCounter(el, target) {
     tick();
 }
 
+// --- Trending Section ---
+function initTrending() {
+    const grid = document.getElementById("trendingGrid");
+    if (!grid) return;
+
+    grid.innerHTML = trendingShoes.map((shoe, i) => `
+        <div class="trending-card ${shoe.featured ? 'featured' : ''}" data-tilt>
+            <div class="card-badge ${shoe.badgeClass}">${shoe.badge}</div>
+            <div class="card-image">
+                <img src="${shoe.image}" alt="${shoe.name}" class="shoe-img" loading="lazy">
+            </div>
+            <div class="card-content">
+                <div class="card-brand">${shoe.brand}</div>
+                <h3 class="card-title">${shoe.name}</h3>
+                <p class="card-desc">${shoe.desc}</p>
+                <div class="card-footer">
+                    <span class="card-price">${shoe.price}</span>
+                    <div class="card-rating">
+                        <span class="stars">${getStars(shoe.rating)}</span>
+                        <span class="rating-count">(${shoe.reviews})</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    `).join("");
+}
+
+// --- News Section ---
+function initNews() {
+    const grid = document.getElementById("newsGrid");
+    if (!grid) return;
+
+    grid.innerHTML = newsArticles.map((article, i) => `
+        <article class="news-card ${i === 0 ? 'news-featured' : ''}">
+            <div class="news-image">
+                <img src="${article.image}" alt="${article.title}" loading="lazy">
+                <div class="news-category ${article.hot ? 'news-hot' : ''}">${article.category}</div>
+            </div>
+            <div class="news-content">
+                <span class="news-date">${article.date}</span>
+                <h3 class="news-title">${article.title}</h3>
+                <p class="news-summary">${article.summary}</p>
+                <a href="#" class="news-link">Read More &rarr;</a>
+            </div>
+        </article>
+    `).join("");
+}
+
 // --- Collection Grid ---
 function initCollection() {
     renderShoes();
@@ -154,7 +331,7 @@ function renderShoes() {
         card.style.animationDelay = `${i * 0.05}s`;
         card.innerHTML = `
             <div class="card-image">
-                <div class="shoe-visual" style="filter: hue-rotate(${shoe.hue}deg);">&#128095;</div>
+                <img src="${shoe.image}" alt="${shoe.name}" class="shoe-img" loading="lazy">
             </div>
             <div class="card-content">
                 <div class="card-brand">${shoe.brand}</div>
@@ -172,7 +349,6 @@ function renderShoes() {
         grid.appendChild(card);
     });
 
-    // Toggle load more button
     const loadMoreBtn = document.getElementById("loadMore");
     if (loadMoreBtn) {
         loadMoreBtn.style.display = visible.length < filtered.length ? "inline-flex" : "none";
@@ -232,7 +408,7 @@ function initTechBars() {
 // --- Scroll Reveal ---
 function initScrollReveal() {
     const elements = document.querySelectorAll(
-        ".trending-card, .tech-card, .review-card, .newsletter-card, .section-header"
+        ".trending-card, .tech-card, .review-card, .newsletter-card, .section-header, .news-card"
     );
 
     elements.forEach(el => el.classList.add("reveal"));

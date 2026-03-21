@@ -471,8 +471,11 @@ body:hover .cursor-glow {
     z-index: 2;
 }
 
-.shoe-emoji {
-    font-size: 10rem;
+.hero-shoe-img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
     filter: drop-shadow(0 20px 40px rgba(255, 77, 77, 0.3));
     animation: float 4s ease-in-out infinite;
 }
@@ -677,21 +680,21 @@ body:hover .cursor-glow {
     right: 0;
     height: 60px;
     background: linear-gradient(to top, var(--bg-card), transparent);
+    z-index: 1;
 }
 
-.shoe-visual {
-    font-size: 6rem;
+/* Shoe images */
+.shoe-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     transition: transform var(--transition-spring);
 }
 
-.trending-card:hover .shoe-visual {
-    transform: scale(1.15) rotate(-5deg);
+.trending-card:hover .shoe-img,
+.collection-card:hover .shoe-img {
+    transform: scale(1.1);
 }
-
-.visual-1 { filter: hue-rotate(0deg); }
-.visual-2 { filter: hue-rotate(60deg); }
-.visual-3 { filter: hue-rotate(120deg); }
-.visual-4 { filter: hue-rotate(240deg); }
 
 .card-content {
     padding: 24px;
@@ -748,10 +751,133 @@ body:hover .cursor-glow {
     color: var(--text-muted);
 }
 
+/* --- News Section --- */
+.news-section {
+    padding: 100px 0;
+    background: var(--bg-secondary);
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.news-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: var(--transition-smooth);
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-lg);
+}
+
+.news-card.news-featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+}
+
+.news-image {
+    position: relative;
+    overflow: hidden;
+    height: 220px;
+}
+
+.news-featured .news-image {
+    height: 100%;
+    min-height: 320px;
+}
+
+.news-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-smooth);
+}
+
+.news-card:hover .news-image img {
+    transform: scale(1.05);
+}
+
+.news-category {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 6px 14px;
+    background: rgba(10, 10, 15, 0.75);
+    color: var(--text-primary);
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    backdrop-filter: blur(10px);
+}
+
+.news-category.news-hot {
+    background: rgba(255, 77, 77, 0.85);
+    color: #fff;
+}
+
+.news-content {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.news-date {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.news-title {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.news-featured .news-title {
+    font-size: 1.5rem;
+}
+
+.news-summary {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+.news-link {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent-1);
+    transition: var(--transition-fast);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.news-link:hover {
+    color: var(--accent-2);
+    gap: 8px;
+}
+
 /* --- Collection Section --- */
 .collection-section {
     padding: 100px 0;
-    background: var(--bg-secondary);
 }
 
 .filter-bar {
@@ -822,6 +948,7 @@ body:hover .cursor-glow {
 /* --- Tech Section --- */
 .tech-section {
     padding: 100px 0;
+    background: var(--bg-secondary);
 }
 
 .tech-grid {
@@ -888,7 +1015,6 @@ body:hover .cursor-glow {
 /* --- Reviews Section --- */
 .reviews-section {
     padding: 100px 0;
-    background: var(--bg-secondary);
 }
 
 .reviews-carousel {
@@ -979,6 +1105,7 @@ body:hover .cursor-glow {
 /* --- Newsletter Section --- */
 .newsletter-section {
     padding: 100px 0;
+    background: var(--bg-secondary);
 }
 
 .newsletter-card {
@@ -1054,8 +1181,11 @@ body:hover .cursor-glow {
     position: relative;
 }
 
-.newsletter-shoe {
-    font-size: 8rem;
+.newsletter-shoe-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
     animation: float 4s ease-in-out infinite;
     filter: drop-shadow(0 20px 40px rgba(255, 77, 77, 0.2));
 }
@@ -1213,8 +1343,9 @@ body:hover .cursor-glow {
         max-width: 350px;
     }
 
-    .shoe-emoji {
-        font-size: 7rem;
+    .hero-shoe-img {
+        width: 250px;
+        height: 250px;
     }
 
     .newsletter-card {
@@ -1233,6 +1364,14 @@ body:hover .cursor-glow {
 
     .tech-grid {
         grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .news-card.news-featured {
+        grid-template-columns: 1fr;
+    }
+
+    .news-featured .news-image {
+        min-height: 220px;
     }
 }
 
@@ -1290,6 +1429,10 @@ body:hover .cursor-glow {
         grid-template-columns: 1fr;
     }
 
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
     .collection-grid {
         grid-template-columns: 1fr;
     }
@@ -1323,6 +1466,11 @@ body:hover .cursor-glow {
 
     .section-title {
         font-size: 1.8rem;
+    }
+
+    .hero-shoe-img {
+        width: 200px;
+        height: 200px;
     }
 
     .trending-card .card-image,
