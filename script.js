@@ -3,29 +3,30 @@
 // ============================================
 
 // --- Shoe Image Database ---
-// Using high-quality sneaker images from Unsplash (free, no hotlink restrictions)
+// Product images stored locally in /images folder.
+// Run `bash download-images.sh` to download them.
 const shoeImages = {
-    ja3: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
-    lebron23: "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&q=80",
-    kd18: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&q=80",
-    book2: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80",
-    gtcut3: "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&q=80",
-    sabrina3: "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80",
-    shai001: "https://images.unsplash.com/photo-1579338559194-a162d19bf842?w=600&q=80",
-    ae2: "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=600&q=80",
-    harden10: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80",
-    don7: "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=600&q=80",
-    curry12: "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=600&q=80",
-    scoot2: "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80",
-    allpro2: "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600&q=80",
-    twowxy: "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=600&q=80",
-    kai2: "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600&q=80",
-    jordan39: "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?w=600&q=80",
-    luka3: "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&q=80",
-    tatum3: "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=600&q=80",
-    mb04: "https://images.unsplash.com/photo-1612902456551-404b5c8b73f2?w=600&q=80",
-    generic1: "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&q=80",
-    hero: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+    ja3: "images/ja-3.webp",
+    lebron23: "images/lebron-23.webp",
+    kd18: "images/kd-18.webp",
+    book2: "images/book-2.webp",
+    gtcut3: "images/gt-cut-3.webp",
+    sabrina3: "images/sabrina-3.webp",
+    shai001: "images/shai-001.webp",
+    ae2: "images/ae-2.webp",
+    harden10: "images/harden-10.webp",
+    don7: "images/don-7.webp",
+    curry12: "images/curry-12.webp",
+    scoot2: "images/scoot-2.webp",
+    allpro2: "images/allpro-2.webp",
+    twowxy: "images/twowxy-v5.webp",
+    kai2: "images/kai-2.webp",
+    jordan39: "images/jordan-39.webp",
+    luka3: "images/luka-3.webp",
+    tatum3: "images/tatum-3.webp",
+    mb04: "images/mb-04.webp",
+    generic1: "images/ja-3.webp",
+    hero: "images/hero.webp",
 };
 
 // --- Trending Shoes Data (March 2026) ---
